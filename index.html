@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Invaders</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wpinv-wrap" aria-label="Space Invaders">
+    <div class="wpinv-head">
+      <h3>Mini juego: Space Invaders</h3>
+      <p>← → para mover • Espacio para disparar • clic al área para enfocarlo</p>
+    </div>
+
+    <div class="wpinv-ui">
+      <button type="button" class="wpinv-btn" data-act="left">◀</button>
+      <button type="button" class="wpinv-btn" data-act="fire">DISPARAR</button>
+      <button type="button" class="wpinv-btn" data-act="right">▶</button>
+      <button type="button" class="wpinv-btn" data-act="reset">RESET</button>
+      <div class="wpinv-hud">Puntos: <b data-score>0</b> • Vidas: <b data-lives>3</b></div>
+    </div>
+
+    <div class="wpinv-stage" tabindex="0" role="application" aria-label="Juego">
+      <canvas class="wpinv-cv" width="900" height="520"></canvas>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
